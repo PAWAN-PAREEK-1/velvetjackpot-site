@@ -1,0 +1,39 @@
+# Velvet Jackpot: Offline Slots
+
+> Fair-odds slots, blackjack and poker. Offline play, free coins hourly. For fun.
+
+## Get the app
+
+- [Velvet Jackpot: Offline Slots on Google Play](https://play.google.com/store/apps/details?id=com.techbizzy.velvetjackpot): coming soon
+- Developer: Techbizzy, a solo indie studio (support@techbizzy.com). About: https://velvetjackpot-site.vercel.app/about
+
+## Main pages
+
+- [Home](https://velvetjackpot-site.vercel.app/): Fair-odds slots, blackjack and poker. Offline play, free coins hourly. For fun.
+
+## More from Techbizzy
+
+- [Parcel Post: Block Jam Puzzle](https://parcelpost-site.vercel.app/): Color block slide puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.parcelpost)
+- [Sprinkle Garden: Pixel Puzzle](https://sprinklegarden-site.vercel.app/): Pixel art color puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.sprinklegarden)
+- [Tile Getaway: Triple Tile Game](https://tilegetaway-site.vercel.app/): Triple tile match puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.tilegetaway)
+- [Kindred Words: Word Solitaire](https://kindredwords-site.vercel.app/): Word association solitaire, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.kindredwords)
+- [Spades Backyard: Card Game](https://spadesbackyard-site.vercel.app/): Classic Spades card game, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.spadesbackyard)
+- [Farkle Inn: Zilch Dice Game](https://farkleinn-site.vercel.app/): Farkle dice game, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.farkleinn)
+- [Planefold: Arrow Puzzle Escape](https://planefold-site.vercel.app/): Arrow escape puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.planefold)
+- [Starsetter: Star Battle Queens](https://starsetter-site.vercel.app/): Star Battle logic puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.starsetter)
+- [Porch Canasta: Hand and Foot](https://porchcanasta-site.vercel.app/): Hand and Foot canasta, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.porchcanasta)
+- [Kitty Mixer: Cat Water Sort](https://kittymixer-site.vercel.app/): Color mixing sort puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.kittymixer)
+- [Skat Lounge: Play Skat Offline](https://skatlounge-site.vercel.app/): Skat card game (German), free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.skatlounge)
+- [MotorKin: Car Maintenance Log](https://motorkin-site.vercel.app/): Car maintenance log, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.motorkin)
+
+## Questions and answers
+
+- Is Velvet Jackpot free? Yes. Velvet Jackpot is free to download and play. Optional one-time purchases are available, with no subscriptions.
+- Does Velvet Jackpot work offline? Yes. Velvet Jackpot plays fully offline, with no account and no Wi-Fi needed.
+- Is Velvet Jackpot on iPhone? Velvet Jackpot is made for Android phones and tablets and comes from Google Play.
+- Who makes Velvet Jackpot? Velvet Jackpot is made by Techbizzy, a small independent studio making calm, fair apps.
+
+## Optional
+
+- [Privacy policy](https://velvetjackpot-site.vercel.app/privacy)
+- [Terms](https://velvetjackpot-site.vercel.app/terms)
